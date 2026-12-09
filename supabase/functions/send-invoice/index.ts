@@ -7,8 +7,8 @@ const corsHeaders = {
 };
 
 const supabase = createClient(
-  "https://demoprojectref0000000.supabase.co",
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRlbW9wcm9qZWN0cmVmMDAwMDAwMCIsInJvbGUiOiJzZXJ2aWNlX3JvbGUiLCJpYXQiOjE3NjQ1NDcyMDAsImV4cCI6MjA4MDEyMzIwMH0.-hh0SSEZSZ4G39Ym2DTz9p0irL-ENMB1l56T8a6aVRY",
+  Deno.env.get("SUPABASE_URL")!,
+  Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
 );
 
 serve(async (req) => {
